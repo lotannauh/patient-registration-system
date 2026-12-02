@@ -14,4 +14,4 @@
 - Form data persists using localStorage
 
 ## Live Demo
-https://lotannauh.github.io/mis3371/Homework4/index.html
+https://lotannauh.github.io/patient-registration-system/Homework4/index.html
